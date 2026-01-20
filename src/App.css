@@ -1,0 +1,423 @@
+/*
+  Styling is intentionally NOT provided.
+
+  TODO: Design your own UI:
+  - layout (grid/cards/table)
+  - typography
+  - buttons/forms
+  - spacing and responsiveness
+*/
+
+/* Navbar Styling */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #1f2933;
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-link.button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Card List button */
+.cardlist-btn {
+  background-color: #1f2933;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.cardlist-btn:hover {
+  background-color: #ffffff;
+  color: #1f2933;
+}
+
+.cardlist-btn.active {
+  background-color: #ffffff; 
+  color: #1f2933;
+  border-color: #ffffff;
+}
+
+/* Add Card button */
+.add-btn {
+  background-color: #2563eb; 
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.add-btn:hover {
+  background-color: #ffffff;
+  color: #1f2933;
+}
+
+.add-btn.active {
+  background-color: #ffffff; 
+  border: 2px solid #ffffff; 
+  color: #1f2933; 
+}
+
+/* Homepage Styling */
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh; 
+  padding: 10px;
+  background-color: #f3f4f6;
+}
+
+.home-card {
+  background-color: #111827;
+  padding: 30px 30px;  
+  border-radius: 12px;
+  width: 400px; 
+  max-width: 100%;
+  color: #f3f4f6;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main title */
+.home-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2px;
+  white-space: pre-line;
+}
+
+.title-greeting {
+  color: #3b82f6;
+  font-size: 1.5rem;
+}
+
+/* Intro paragraph */
+.home-intro {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+  line-height: 1.6;
+  font-weight: bold;
+}
+
+/* Features section */
+.home-features {
+  margin-bottom: 32px;
+}
+
+.feature-label {
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+/* Section subtitles */
+.home-subtitle {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* Start button */
+.home-start-button {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s;
+  width: 100px;
+  text-align: center;
+}
+
+.home-start-button:hover {
+  background-color: #ffffff;
+  color: #1f2933;
+}
+
+/* Features List */
+.home-features ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.home-features li {
+  margin-bottom: 8px;
+  white-space: pre-line;
+}
+
+/* CardList Page Styling */
+
+.cardlist-container {
+  padding: 32px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cardlist-title {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  text-align: left;
+  color:#2563eb;
+}
+
+/* Status & error messages */
+.status-text {
+  color: #6b7280;
+  margin-bottom: 24px;
+  font-weight: bold;
+}
+
+.error-text {
+  color: #ef4444;
+  margin-bottom: 24px;
+  font-weight: bold;
+}
+
+
+/* Scrollable container */
+.card-scroll-container {
+  max-height: 500px;    
+  overflow-y: auto;      
+  overflow-x: hidden;
+  padding-right: 20px;   
+  box-sizing: content-box; 
+  padding-top: 1px;
+}
+
+/* Grid layout */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 60px;
+  justify-items: center;
+  background-color: lightgrey;
+  padding-top:30px;
+  border-radius: 6px;
+  padding-bottom: 30px;
+}
+
+.card-scroll-container::-webkit-scrollbar {
+  width: 10px;          
+}
+
+.card-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #2563eb; 
+  border-radius: 6px;
+}
+
+.card-scroll-container::-webkit-scrollbar-track {
+  background-color: transparent; 
+  border-radius: 6px;
+}
+
+/* Individual card */
+.card {
+  width: 220px;             
+  min-height: 100px;         
+  background-color: #1f2933;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card image */
+.card-image {
+  width: 100%;
+  height: 280px;    
+  object-fit: cover;
+}
+
+/* Card body */
+.card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  flex-grow: 1;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.2s ease;
+}
+
+/* Card header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Edit icon */
+.card-edit-icon {
+  font-size: 1.2rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.card-edit-icon:hover {
+  transform: scale(1.2);
+  transition: transform 0.2s ease;
+}
+
+/* Card title */
+.card-title {
+  font-size: 1.2rem;
+  margin: 0;
+  color:#ffffff;
+}
+
+/* Card ID */
+.card-id {
+  font-size: 0.9rem;
+  color:#3b82f6;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Actions container */
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+/* Edit button */
+.card-edit-btn {
+  padding: 6px 12px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.card-edit-btn:hover {
+  background-color: #ffffff;
+  color: #1f2933;
+}
+
+/* Delete button */
+.card-delete-btn {
+  padding: 10px 75px;
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.card-delete-btn:hover {
+  background-color: #ffffff;
+  color: #1f2933;
+}
+
+.card-delete-btn:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Add & Edit Form Styling */
+.form-container {
+  background-color: #111827;  
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 40px auto;
+  color: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form Title */
+.form-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: #2563eb;            
+  text-align: center;
+}
+
+/* Labels */
+.form-label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  display: block;
+  color: #f3f4f6;
+}
+
+/* Inputs */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #1f2933;
+  color: #f3f4f6;
+  margin-bottom: 16px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.4);
+}
+
+/* Submit Button */
+.form-submit-btn {
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  width: 100%;
+}
+
+.form-submit-btn:hover {
+  background-color: #ffffff;
+  color: #1f2933;
+}
+
+/* Error & Status Messages */
+.error-text {
+  color: #ef4444;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.status-text {
+  color: #6b7280;
+  font-style: italic;
+  margin-bottom: 16px;
+}
